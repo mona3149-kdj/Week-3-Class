@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Future Vision — Era of No Time</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="week3new.css" />
+</head>
+<body>
+<header>
+
+  <div class="site-wrap">
+    <h1><span class="hl-brand">Future Vision: Era of Timeless Crossings</span> <em></em></h1>
+    <nav aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="era.html">The Endpoint</a>   <!-- << link to page 2 -->
+    </nav>
+  </div>
+</header>
+
+
+
+<main class="site-wrap">
+  <section class="hero">
+  <!-- LEFT: circle (unchanged styles), margin canceled only here -->
+  <div class="hero-art">
+    <div class="box1 animated infinite rotate-full no-margins">
+      <img src="black2.jpg" alt="" />
+    </div>
+  </div>
+
+  <!-- RIGHT: your existing welcome content -->
+  <div class="hero-copy content">
+    <h1 class="title"><span class="hl-neon">Welcome</span> to the Era of No Time</h1>
+    <p class="lead">
+      We reached the endpoints of a black hole—knots where timelines touch. Visitors from earlier centuries
+      arrive here because their near-possible futures brush against ours. This site is a quiet Web Infonator:
+      it explains the rules of crossing and helps you decide whether to stay or return.
+    </p>
+    <div class="cta">
+      <a class="button" href="era.html">Enter the Endpoint</a>
+    </div>
+  </div>
+</section>
+
+
+  <section class="card what-help">
+  <h1 class="section-title">
+    <span>What do we help you with</span>
+  </h1>
+<h2>
+  <p class="feature-copy">
+    Learn how to pick a stable arrival, understand the risks, and decide calmly--See the same rules applied to history--Use it when you’re ready to go home.
+  </p>
+  </h2>
+</section>
+</main>
+
+<footer class="site-wrap">
+  <small>MONA BAKHTIYOROVA-WEEK3-MEDIART213</small>
+</footer>
+<script>
+  (function(){
+    const el = document.getElementById('welcome-title');
+    if(!el) return;
+    const txt = el.getAttribute('data-text') || '';
+    el.textContent = '';
+    let i = 0;
+    function type() {
+      if (i <= txt.length) {
+        el.textContent = txt.slice(0, i++);
+        setTimeout(type, 28); // typing speed (ms per char)
+      }
+    }
+    type();
+  })();
+</script>
+</body>
+</html>
